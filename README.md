@@ -1,130 +1,83 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,6,12,18&height=220&section=header&text=PRANAV%20PN&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20ML%20%7C%20Deep%20Learning%20Challenger&descAlignY=58&descSize=20" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=3000&pause=1000&color=FF3B30&center=true&vCenter=true&width=600&lines=ROUND+1...+FIGHT!;LOADING+NEURAL+NETWORKS...;TRAINING+MODEL...+100%25;SPECIAL+MOVE%3A+RAGING+DEMON+DEBUG;PLAYER+SELECTED%3A+PRANAV+PN" alt="Typing SVG" />
+<img src="./assets/header.svg" width="100%"/>
 
 </div>
 
----
+<br>
 
-### 🥋 CHARACTER SELECT
+<div align="center">
+<img src="./assets/vs-screen.svg" width="100%"/>
+</div>
 
-```
-╔══════════════════════════════════════════════════════════╗
-║   PLAYER 1                              PLAYER 2 (BUGS)    ║
-║   PRANAV PN                             ???????            ║
-║   HP ████████████████████████░░        HP ██░░░░░░░░░░░░░░ ║
-║   POWER: AI / ML / DEEP LEARNING                            ║
-║   STYLE: Full-Stack + Data Science Hybrid                   ║
-╚══════════════════════════════════════════════════════════╝
-```
+<br>
 
-### 🎮 ABOUT THIS FIGHTER
+## // ABOUT THIS FIGHTER
 
-```python
-class PranavPN:
-    def __init__(self):
-        self.role        = "AI/ML & Deep Learning Enthusiast"
-        self.currently_training_in = ["Machine Learning", "Deep Learning", "Neural Networks"]
-        self.weapons      = ["Python", "TensorFlow", "PyTorch", "Scikit-learn"]
-        self.special_move = "Raging Demon Debug 🔥 (never misses a bug)"
-        self.mission      = "Level up every single day, one commit at a time"
+- 🧠 Deep into **AI, Machine Learning & Deep Learning**
+- 🛠️ Full-stack fluent — frontend to backend, when the project calls for it
+- 📈 Daily training ground: **LeetCode**
+- 🤝 Open to collabs, open source, and AI/ML projects
+- ⚡ Special move: finds the one bug hiding behind five other bugs
 
-    def fight(self):
-        while True:
-            self.learn()
-            self.build()
-            self.ship()
-```
+<img src="./assets/divider.svg" width="100%"/>
 
-- 🧠 Currently diving deep into **AI, Machine Learning & Deep Learning**
-- 🛠️ Comfortable across the **full stack**, from frontend to backend
-- 📈 Always grinding — **LeetCode** is my daily training arena
-- 🤝 Open to **collabs**, **open source**, and **AI/ML projects**
-- ⚡ Fun fact: I debug code like it's a combo chain — hit by hit, no mercy
+## // COMBO LIST — TECH STACK
 
----
+<table align="center">
+<tr>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=python" width="48"/><br><sub>Python</sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=tensorflow" width="48"/><br><sub>TensorFlow</sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=pytorch" width="48"/><br><sub>PyTorch</sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=sklearn" width="48"/><br><sub>scikit-learn</sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=opencv" width="48"/><br><sub>OpenCV</sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=jupyter" width="48"/><br><sub>Jupyter</sub></td>
+</tr>
+<tr>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=react" width="48"/><br><sub>React</sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=flask" width="48"/><br><sub>Flask</sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=django" width="48"/><br><sub>Django</sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=postgres" width="48"/><br><sub>PostgreSQL</sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=git" width="48"/><br><sub>Git</sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=linux" width="48"/><br><sub>Linux</sub></td>
+</tr>
+</table>
 
-### 🕹️ COMBO LIST (TECH STACK)
+<img src="./assets/divider.svg" width="100%"/>
+
+## // CPU PERFORMANCE METRICS
 
 <div align="center">
 
-**Languages**
-<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Pranav-PN&show_icons=true&theme=react&hide_border=true&bg_color=0D0D0D&title_color=FFD400&text_color=ffffff&icon_color=ff3b30"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranav-PN&layout=compact&theme=react&hide_border=true&bg_color=0D0D0D&title_color=FFD400&text_color=ffffff"/>
 
-**AI / ML / Deep Learning**
-<br>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Pranav-PN&theme=react&hide_border=true&background=0D0D0D&ring=ff3b30&fire=FFD400&currStreakLabel=FFD400"/>
 
-**Web / Backend**
-<br>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-
-**Tools & Platforms**
-<br>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Pranav-PN&theme=dracula&no-frame=true&row=1&column=6"/>
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%"/>
 
-### 📊 CPU PERFORMANCE METRICS (GITHUB STATS)
+## // ESTABLISH UPLINK
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Pranav-PN&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=FF3B30&icon_color=FF3B30"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranav-PN&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=FF3B30"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Pranav-PN&theme=react&hide_border=true&background=0D1117&ring=FF3B30&fire=FF3B30&currStreakLabel=FF3B30"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Pranav-PN&theme=onedark&no-frame=true&row=1&column=6"/>
+<a href="https://www.linkedin.com/in/pranav-p-n-9729691b5/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="44"/></a>&nbsp;&nbsp;
+<a href="https://leetcode.com/u/pranav_P_N/" target="_blank"><img src="https://skillicons.dev/icons?i=leetcode" width="44"/></a>&nbsp;&nbsp;
+<a href="mailto:pranavpn2006@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" width="44"/></a>
 
 </div>
 
----
-
-### 🌐 CONNECT WITH PLAYER 1
+<br>
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/pranav-p-n-9729691b5/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://leetcode.com/u/pranav_P_N/" target="_blank">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-<a href="mailto:pranavpn2006@gmail.com" target="_blank">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<img src="https://komarev.com/ghpvc/?username=Pranav-PN&style=flat-square&color=ff3b30&label=PROFILE+VIEWS"/>
 
-</div>
+<br><br>
 
----
-
-<div align="center">
-
-> "The real enemy was never the opponent. It was the bug you refused to fix." — Unknown Debugger
-
-<img src="https://komarev.com/ghpvc/?username=Pranav-PN&style=for-the-badge&color=ff3b30&label=PROFILE+VIEWS"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,6,12,18&height=100&section=footer"/>
+<img src="./assets/footer.svg" width="100%"/>
 
 </div>

@@ -40,17 +40,7 @@ I aim to approach technical problems methodically: understand the requirement, c
   +----------------------------------------------------+
 ```
 
-## Personal Inspirations
 
-### Stephen Curry
-
-<div align="center">
-  <img src="./assets/ascii-art-2026-12-22-10-36-14.png" alt="ASCII art portrait of Stephen Curry" width="82%" />
-  <br />
-  <sub>Stephen Curry, rendered in ASCII art</sub>
-</div>
-
-Stephen Curry is an inspiration to me. His commitment to preparation, repetition, and continual improvement is a reminder that strong results are built over time. I try to bring that same mindset to programming: practice the fundamentals, learn from mistakes, and keep improving through consistent work.
 
 ### Akuma from Street Fighter
 
@@ -59,8 +49,6 @@ Stephen Curry is an inspiration to me. His commitment to preparation, repetition
   <br />
   <sub>Akuma from Street Fighter, rendered in ASCII art</sub>
 </div>
-
-I kept the Akuma artwork as a personal Street Fighter reference. The ASCII treatment also connects it to this profile's technical focus: it turns a visual character into an image made from text. It adds personality while keeping the coding theme relevant, without suggesting that the character defines my professional identity.
 
 ## Collaboration
 

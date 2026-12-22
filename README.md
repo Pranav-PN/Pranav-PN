@@ -3,7 +3,7 @@
 <img src="./assets/header.svg" width="100%"/>
 
 <!-- Animated Arcade Sub-Header -->
-<img src="https://demolab.com..." alt="Arcade Typing SVG" />
+<img src="https://demolab.com" alt="Arcade Typing SVG" />
 
 </div>
 
@@ -17,7 +17,7 @@
 
 ## // ABOUT THIS FIGHTER
 
-<!-- Pixelated Akuma Raging Demon Showcase -->
+<!-- Make sure akuma.png is uploaded inside your ./assets/ folder! -->
 <div align="center">
   <img src="./assets/akuma.png" width="85%" alt="Pixel Akuma — Shun Goku Satsu"/>
   <br>
@@ -66,20 +66,6 @@
 
 <img src="./assets/divider.svg" width="100%"/>
 
-## // STAGE SELECT — FEATURED QUESTS
-
-<!-- Replace YOUR_REPO_1 and YOUR_REPO_2 with your top GitHub repository names -->
-<div align="center">
-  <a href="https://github.com">
-    <img src="https://vercel.app" />
-  </a>
-  <a href="https://github.com">
-    <img src="https://vercel.app" />
-  </a>
-</div>
-
-<img src="./assets/divider.svg" width="100%"/>
-
 ## // CPU PERFORMANCE METRICS & TRAINING ARC
 
 <div align="center">
@@ -109,15 +95,6 @@
 
 <!-- 8-Bit Commit-Eating Pixel Pet -->
 <img src="https://vercel.app" alt="Pixel Pet" />
-
-<br><br>
-
-<!-- Contribution Snake (Requires GitHub Action setup in your repo) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
-  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
-  <img alt="github-snake" src="https://githubusercontent.com" />
-</picture>
 
 </div>
 

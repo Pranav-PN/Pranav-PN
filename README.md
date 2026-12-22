@@ -1,83 +1,76 @@
-<div align="center">
+  <div align="center">
 
-<img src="./assets/header.svg" width="100%"/>
+  # Hi there, I'm Pranav PN 👋
+  ### AI | ML | Deep Learning Enthusiast
 
-</div>
+  <img src="https://capsule-render.vercel.app/render?type=waving&color=auto&height=200&section=header&text=Welcome%20to%20my%20World&fontSize=50&animation=f
+  adeIn" width="100%" />
 
-<br>
+  <!-- Pixel Art Banner - AI/Tech themed -->
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJndXp6bm96am56am56am56am56am56am56am56am56am56am56amZ&ep=v1_gifs_search&rid=giphy.gif&ct=g"
+  width="400" />
 
-<div align="center">
-<img src="./assets/vs-screen.svg" width="100%"/>
-</div>
+  ---
 
-<br>
+  ### 💫 About Me:
+  I am a passionate developer focusing on the intersection of **Artificial Intelligence** and **Software Engineering**. I love building intelligent systems
+  that can learn and adapt. Currently, I'm diving deep into **Deep Learning** and neural network architectures.
 
-## // ABOUT THIS FIGHTER
+  - 🔭 I’m currently working on **AI-driven projects**.
+  - 🌱 I’m currently learning **Advanced Neural Networks and Transformers**.
+  - 💬 Ask me about **Python, ML, or why AI is the future**.
+  - 📫 How to reach me: **[pranavpn2006@gmail.com](mailto:pranavpn2006@gmail.com)**
 
-- 🧠 Deep into **AI, Machine Learning & Deep Learning**
-- 🛠️ Full-stack fluent — frontend to backend, when the project calls for it
-- 📈 Daily training ground: **LeetCode**
-- 🤝 Open to collabs, open source, and AI/ML projects
-- ⚡ Special move: finds the one bug hiding behind five other bugs
+  ---
 
-<img src="./assets/divider.svg" width="100%"/>
+  ### 🛠 Tech Stack:
 
-## // COMBO LIST — TECH STACK
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,scikitlearn,opencv,numpy,pandas,cpp,c,git,github,vscode,linux" />
+  </p>
 
-<table align="center">
-<tr>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=python" width="48"/><br><sub>Python</sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=tensorflow" width="48"/><br><sub>TensorFlow</sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=pytorch" width="48"/><br><sub>PyTorch</sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=sklearn" width="48"/><br><sub>scikit-learn</sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=opencv" width="48"/><br><sub>OpenCV</sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=jupyter" width="48"/><br><sub>Jupyter</sub></td>
-</tr>
-<tr>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=react" width="48"/><br><sub>React</sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=flask" width="48"/><br><sub>Flask</sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=django" width="48"/><br><sub>Django</sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=postgres" width="48"/><br><sub>PostgreSQL</sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=git" width="48"/><br><sub>Git</sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=linux" width="48"/><br><sub>Linux</sub></td>
-</tr>
-</table>
+  ---
 
-<img src="./assets/divider.svg" width="100%"/>
+  ### 📊 GitHub Stats:
 
-## // CPU PERFORMANCE METRICS
+  <p align="center">
+    <img src="https://github-readme-stats.vercel.app/api?username=Pranav-PN&show_icons=true&theme=tokyonight&count_private=true" alt="Pranav-PN's GitHub
+  Stats" />
+  </p>
 
-<div align="center">
+  <p align="center">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranav-PN&layout=compact&theme=tokyonight" alt="Top Languages" />
+  </p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Pranav-PN&show_icons=true&theme=react&hide_border=true&bg_color=0D0D0D&title_color=FFD400&text_color=ffffff&icon_color=ff3b30"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranav-PN&layout=compact&theme=react&hide_border=true&bg_color=0D0D0D&title_color=FFD400&text_color=ffffff"/>
+  <p align="center">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Pranav-PN&theme=tokyonight" alt="GitHub Streak" />
+  </p>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Pranav-PN&theme=react&hide_border=true&background=0D0D0D&ring=ff3b30&fire=FFD400&currStreakLabel=FFD400"/>
+  ---
 
-<img src="https://github-profile-trophy.vercel.app/?username=Pranav-PN&theme=dracula&no-frame=true&row=1&column=6"/>
+  ### 🏆 Competitive Programming:
 
-</div>
+  <p align="center">
+    <a href="https://leetcode.com/u/pranav_P_N/">
+      <img src="https://leetcard.jacoblin.cool/pranav_P_N?theme=dark&font=Syne%20Mono&ext=activity" alt="LeetCode Stats" />
+    </a>
+  </p>
 
-<img src="./assets/divider.svg" width="100%"/>
+  ---
 
-## // ESTABLISH UPLINK
+  ### 🌐 Connect with me:
 
-<div align="center">
+  <p align="center">
+  <a href="https://linkedin.com/in/pranav-p-n-9729691b5/" target="blank"><img align="center"
+  src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Pranav-PN"
+  height="30" width="40" /></a>
+  <a href="https://leetcode.com/u/pranav_P_N/" target="blank"><img align="center"
+  src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="pranav_P_N"
+  height="30" width="40" /></a>
+  <a href="mailto:pranavpn2006@gmail.com" target="blank"><img align="center" src="https://img.icons8.com/color/48/000000/gmail-new.png" alt="Email"
+  height="30" width="30" /></a>
+  </p>
 
-<a href="https://www.linkedin.com/in/pranav-p-n-9729691b5/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="44"/></a>&nbsp;&nbsp;
-<a href="https://leetcode.com/u/pranav_P_N/" target="_blank"><img src="https://skillicons.dev/icons?i=leetcode" width="44"/></a>&nbsp;&nbsp;
-<a href="mailto:pranavpn2006@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" width="44"/></a>
+  <img src="https://raw.githubusercontent.com/Pranav-PN/Pranav-PN/main/pixel-separator.gif" width="100%" />
 
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Pranav-PN&style=flat-square&color=ff3b30&label=PROFILE+VIEWS"/>
-
-<br><br>
-
-<img src="./assets/footer.svg" width="100%"/>
-
-</div>
+  </div>

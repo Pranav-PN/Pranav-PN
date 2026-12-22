@@ -41,13 +41,9 @@ I aim to approach technical problems methodically: understand the requirement, c
 ```
 
 
-
-### Akuma from Street Fighter
-
 <div align="center">
   <img src="./assets/ascii-art-2026-12-22-10-30-48.png" alt="ASCII art portrait of Akuma from Street Fighter" width="82%" />
   <br />
-  <sub>Akuma from Street Fighter, rendered in ASCII art</sub>
 </div>
 
 ## Collaboration
@@ -58,3 +54,4 @@ I am open to connecting on open-source contributions and projects involving AI/M
 
 - **Email:** [pranavpn2006@gmail.com](mailto:pranavpn2006@gmail.com)
 - **GitHub:** [github.com/Pranav-PN](https://github.com/Pranav-PN)
+- **Leetcode:** [https://leetcode.com/u/pranav_P_N/](https://leetcode.com/u/pranav_P_N/)
